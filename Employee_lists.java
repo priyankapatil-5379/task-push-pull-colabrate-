@@ -4,6 +4,7 @@ public class Employee {
 	    private int empId;
 	    private String empName;
 	    private double salary;
+	    int age;
 
 	    Employee(int empId, String empName, double salary) {
 	        this.empId = empId;
